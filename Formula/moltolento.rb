@@ -1,17 +1,17 @@
 class Moltolento < Formula
   desc "Headless music library CLI, OpenSubsonic/MCP server, and local speaker player"
   homepage "https://moltolento.com/cli"
-  version "0.1.20"
+  version "0.1.26"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.20/moltolento_0.1.20_darwin-aarch64.tar.gz"
-      sha256 "0b93a14930a460f7a427eb8514c28989327d688a5000bc50053bba8e38725f3e"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.26/moltolento_0.1.26_darwin-aarch64.tar.gz"
+      sha256 "4dc80c08a319198ddcbe0784e16196f97b6f34ad90d888719d4e171d49b98251"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.20/moltolento_0.1.20_darwin-x86_64.tar.gz"
-      sha256 "edc5ed3cce135a5fbddfe75bc5ef9d9508331ded75aaa0b61f8d13ee62d682d9"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.26/moltolento_0.1.26_darwin-x86_64.tar.gz"
+      sha256 "0d50adf889555662ef3586fc1589286b434c828c47728f5e0bb530690722b9a3"
     end
   end
 
@@ -19,12 +19,12 @@ class Moltolento < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.20/moltolento_0.1.20_linux-aarch64.tar.gz"
-      sha256 "c87663e7d44d7a1204d371c54dcb5d9d537796399988a718f52155a56d428b8f"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.26/moltolento_0.1.26_linux-aarch64.tar.gz"
+      sha256 "03a4c96f6bcdf742bc83a1d7c281f38ffe7fc3e1c34b873d6cd7c27aa61fffdc"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.20/moltolento_0.1.20_linux-x86_64.tar.gz"
-      sha256 "cf104a2d733ba9ffbd170a95466510cb52f5ed7a1204fb358c776b1b68d3fc34"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.26/moltolento_0.1.26_linux-x86_64.tar.gz"
+      sha256 "b74f809bdb2ac609d33cab02badac0093963e00a4ffff98df4407368dc4752bc"
     end
   end
 
