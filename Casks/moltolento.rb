@@ -1,6 +1,6 @@
 cask "moltolento" do
-  version "0.1.27,d9d8c8f4-e8b2-4b79-a628-0d00be626413"
-  sha256 "41013b8a4b4e214ffe10e49e50ca62abad035c11104e7f3046bb41471fe164df"
+  version "0.1.28,ecb8d4c8-fe4a-4beb-beda-c00d704b2163"
+  sha256 "69c91ed6474ada4046f0f8884596056fe0f03acf6d14d70d35249699d804fcc4"
 
   url "https://api.mocco.club/v1/desktop/artifacts/#{version.csv.second}/download"
   name "Moltolento"
