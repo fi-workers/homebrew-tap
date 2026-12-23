@@ -1,17 +1,17 @@
 class Moltolento < Formula
   desc "Headless music library CLI, OpenSubsonic/MCP server, and local speaker player"
   homepage "https://moltolento.com/cli"
-  version "0.1.28"
+  version "0.1.29"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.28/moltolento_0.1.28_darwin-aarch64.tar.gz"
-      sha256 "60934d31c00109f1f5f7d2bf28eb0cbfbc3882a4412bf8d65505c00502554aa4"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.29/moltolento_0.1.29_darwin-aarch64.tar.gz"
+      sha256 "55e72a6a4bd3eb319917801343c278652aded47d0c592c3cf4748ef9e3b09c8f"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.28/moltolento_0.1.28_darwin-x86_64.tar.gz"
-      sha256 "cf5c594eb41262664cc453af71c9beedc1f7dab983d22091e58f1231adbc1669"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.29/moltolento_0.1.29_darwin-x86_64.tar.gz"
+      sha256 "d1e1af743f6302a59dcc28a2864f4be17e8aad13467986c788da0943b3215f14"
     end
   end
 
@@ -19,12 +19,12 @@ class Moltolento < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.28/moltolento_0.1.28_linux-aarch64.tar.gz"
-      sha256 "ed9cdf34f2e74ee0436e593a777de2fd6a2fcec47e76652d0c4a2695672f7f1c"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.29/moltolento_0.1.29_linux-aarch64.tar.gz"
+      sha256 "dada98280cd565ac3dfe29df7a52a3d2dab3bc8d6ba5cf021776cb27287a239a"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.28/moltolento_0.1.28_linux-x86_64.tar.gz"
-      sha256 "eff2ab50d75f33b6220a9c851679e8f8ed29c3f61264f06b27aa9c154d6c2178"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.29/moltolento_0.1.29_linux-x86_64.tar.gz"
+      sha256 "7c1a9bdfeea5c5d9c99ddfd0e23325d095ee3182ea12c5ddf109777a5b9b3022"
     end
   end
 
