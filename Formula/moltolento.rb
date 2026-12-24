@@ -1,17 +1,17 @@
 class Moltolento < Formula
   desc "Headless music library CLI, OpenSubsonic/MCP server, and local speaker player"
   homepage "https://moltolento.com/cli"
-  version "0.1.31"
+  version "0.1.32"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.31/moltolento_0.1.31_darwin-aarch64.tar.gz"
-      sha256 "ccd2c964494d452cc1f8c746a1a3ef54615f422f7de69b0b9312715b23432c3e"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.32/moltolento_0.1.32_darwin-aarch64.tar.gz"
+      sha256 "e436954372047fcc33fe3ead0832ed7e4d1985b3e14f8da4a74af56b994946b7"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.31/moltolento_0.1.31_darwin-x86_64.tar.gz"
-      sha256 "e4bba360458514960b54611bd50bad73f88769c1bf98b640d9bb1cb924c7d8dc"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.32/moltolento_0.1.32_darwin-x86_64.tar.gz"
+      sha256 "46c9a3859f342e660845f856d88fcdc4d26743a2ad4e6a10795354e8dee79513"
     end
   end
 
@@ -19,12 +19,12 @@ class Moltolento < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.31/moltolento_0.1.31_linux-aarch64.tar.gz"
-      sha256 "f7d9f73e9eebd9c12b1bd534e9077882e36f17f2eac059cd170c04a3388d0c6e"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.32/moltolento_0.1.32_linux-aarch64.tar.gz"
+      sha256 "a202dbd9c31781e1da1797a157efe7b42232964686d76f2d0f2029078b4ee79a"
     end
     on_intel do
-      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.31/moltolento_0.1.31_linux-x86_64.tar.gz"
-      sha256 "1a045e3ccb8585ce41a28893fd1c06d9490a2959c807103c91ab9a801eb30e6e"
+      url "https://github.com/fi-workers/homebrew-tap/releases/download/cli-v0.1.32/moltolento_0.1.32_linux-x86_64.tar.gz"
+      sha256 "be05436376c2a609d40b55b70bf8f6b61e35cca2725e472ff57e207a779a8833"
     end
   end
 
