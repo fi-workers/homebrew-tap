@@ -1,8 +1,8 @@
 cask "mocco-shot" do
-  version "0.5.3"
-  sha256 "974652116d88ad41971240109a20c2abdceed8fab6c33e023bfbe0cc08c22b22"
+  version "0.5.4"
+  sha256 "e0c6aa430afa93c77f2639ddefa95d3426953388253597fd1298294788e849ab"
 
-  url "https://api.mocco.club/v1/desktop/artifacts/b93e5582-add6-4e1b-bedb-dea66218de1c/download"
+  url "https://api.mocco.club/v1/desktop/artifacts/78dfa31c-2864-46b6-a768-e347040f6379/download"
   name "Mocco Shot"
   desc "Menu bar capture, recording, and annotation"
   homepage "https://www.mocco.club/shot/"
